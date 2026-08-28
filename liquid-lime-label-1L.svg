@@ -1,0 +1,196 @@
+<svg width="1700" height="640" viewBox="0 0 1700 640" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <!-- Background -->
+  <rect x="0" y="0" width="1700" height="640" fill="#ffffff"/>
+
+  <!-- Section boundaries -->
+  <rect x="0" y="0" width="440" height="600" fill="#ffffff"/>
+  <rect x="440" y="0" width="580" height="600" fill="#ffffff"/>
+  <rect x="1020" y="0" width="255" height="600" fill="#1b3a63"/>
+  <rect x="1275" y="0" width="425" height="600" fill="#ffffff"/>
+
+  <!-- vertical divider lines -->
+  <line x1="440" y1="0" x2="440" y2="600" stroke="#111111" stroke-width="2"/>
+  <line x1="1020" y1="0" x2="1020" y2="600" stroke="#111111" stroke-width="2"/>
+  <line x1="1275" y1="0" x2="1275" y2="600" stroke="#111111" stroke-width="2"/>
+
+  <!-- outer border -->
+  <rect x="2" y="2" width="1696" height="596" fill="none" stroke="#111111" stroke-width="3"/>
+
+  <!-- ===================== SECTION 1: Application Rates ===================== -->
+  <g font-size="17" fill="#111111">
+    <text x="20" y="35" font-size="21" font-weight="bold">Application Rates:</text>
+
+    <!-- table -->
+    <g stroke="#111111" stroke-width="1.5" fill="none">
+      <rect x="20" y="55" width="200" height="30"/>
+      <rect x="220" y="55" width="200" height="30"/>
+      <rect x="20" y="85" width="200" height="55"/>
+      <rect x="220" y="85" width="200" height="55"/>
+      <rect x="20" y="140" width="200" height="55"/>
+      <rect x="220" y="140" width="200" height="55"/>
+      <rect x="20" y="195" width="200" height="40"/>
+      <rect x="220" y="195" width="200" height="40"/>
+      <rect x="20" y="235" width="200" height="35"/>
+      <rect x="220" y="235" width="200" height="35"/>
+      <rect x="20" y="270" width="200" height="30"/>
+      <rect x="220" y="270" width="200" height="30"/>
+    </g>
+    <g font-size="16">
+      <text x="28" y="75" font-weight="bold">Crop</text>
+      <text x="228" y="75" font-weight="bold">Rate</text>
+
+      <text x="28" y="100" font-weight="bold">Crucifers :</text>
+      <text x="28" y="118" font-size="14">(Cauliflower,</text>
+      <text x="28" y="134" font-size="14">broccoli, cabbage)</text>
+      <text x="228" y="106">250ml per 20 liter</text>
+      <text x="228" y="124">water</text>
+
+      <text x="28" y="155" font-weight="bold">Legumes:</text>
+      <text x="28" y="171" font-size="14">(Beans, peas,</text>
+      <text x="28" y="187" font-size="14">groundnut, soybean)</text>
+      <text x="228" y="161">150ml per 20 liter</text>
+      <text x="228" y="179">water</text>
+
+      <text x="28" y="212" font-weight="bold">Oil crops:</text>
+      <text x="28" y="228" font-size="14">(Canola, sunflower)</text>
+      <text x="228" y="212">150ml per 20 liter</text>
+      <text x="228" y="228">water</text>
+
+      <text x="28" y="257">Soil application</text>
+      <text x="228" y="257">2 &#8211; 5 liter per hectare</text>
+    </g>
+
+    <text x="20" y="325" font-size="19" font-weight="bold">Warranty:</text>
+    <text x="20" y="348" font-size="14">
+      <tspan x="20" dy="0">Although this product has been extensively tested under</tspan>
+      <tspan x="20" dy="18">large variety of conditions the manufacturer does not</tspan>
+      <tspan x="20" dy="18">warrant that it will be efficacious under all conditions</tspan>
+      <tspan x="20" dy="18">because the action and effect thereof may be affected by</tspan>
+      <tspan x="20" dy="18">factors such as abnormal climatic conditions as well as</tspan>
+      <tspan x="20" dy="18">method, time and accuracy of application.</tspan>
+    </text>
+  </g>
+
+  <!-- ===================== SECTION 2: Center ===================== -->
+  <g fill="#111111" text-anchor="middle">
+    <text x="730" y="80" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="bold">Liquid Lime</text>
+    <text x="730" y="120" font-size="19">A concentrated Calcium suspension</text>
+    <text x="730" y="145" font-size="19">liquid soil conditioner.</text>
+
+    <!-- composition table -->
+    <g text-anchor="start">
+      <rect x="460" y="170" width="540" height="42" fill="#3d7ab5" stroke="#111111" stroke-width="1.5"/>
+      <text x="730" y="190" text-anchor="middle" fill="#ffffff" font-size="16">Composition:</text>
+      <text x="730" y="208" text-anchor="middle" fill="#ffffff" font-size="16">Calcium (Ca)  400g/L (40% w/v)</text>
+
+      <g stroke="#111111" stroke-width="1.2" fill="none">
+        <rect x="460" y="212" width="330" height="30"/>
+        <rect x="790" y="212" width="210" height="30"/>
+        <rect x="460" y="242" width="330" height="30"/>
+        <rect x="790" y="242" width="210" height="30"/>
+        <rect x="460" y="272" width="330" height="30"/>
+        <rect x="790" y="272" width="210" height="30"/>
+        <rect x="460" y="302" width="330" height="30"/>
+        <rect x="790" y="302" width="210" height="30"/>
+      </g>
+      <g font-size="15" fill="#111111">
+        <text x="470" y="232">SG:</text>
+        <text x="800" y="232">1.65</text>
+        <text x="470" y="262">Neutralizing Value (NV):</text>
+        <text x="800" y="262">&gt; 95%</text>
+        <text x="470" y="292">pH:</text>
+        <text x="800" y="292">9-10</text>
+        <text x="470" y="322">Particle size:</text>
+        <text x="800" y="322">&lt; 8 micron</text>
+      </g>
+    </g>
+
+    <!-- Zimbabwe flag (simplified) -->
+    <g transform="translate(650,355)">
+      <clipPath id="flagClip"><rect x="0" y="0" width="160" height="100"/></clipPath>
+      <g clip-path="url(#flagClip)">
+        <rect x="0" y="0" width="160" height="100" fill="#ffffff"/>
+        <rect x="0" y="0" width="160" height="14.3" fill="#006400"/>
+        <rect x="0" y="14.3" width="160" height="14.3" fill="#ffd200"/>
+        <rect x="0" y="28.6" width="160" height="14.3" fill="#d40000"/>
+        <rect x="0" y="42.9" width="160" height="14.2" fill="#000000"/>
+        <rect x="0" y="57.1" width="160" height="14.3" fill="#d40000"/>
+        <rect x="0" y="71.4" width="160" height="14.3" fill="#ffd200"/>
+        <rect x="0" y="85.7" width="160" height="14.3" fill="#006400"/>
+        <polygon points="0,0 0,100 60,50" fill="#ffffff"/>
+        <polygon points="0,10 0,90 50,50" fill="#000000"/>
+        <polygon points="5,20 5,80 40,50" fill="#d40000"/>
+        <circle cx="15" cy="50" r="9" fill="#ffd200"/>
+        <polygon points="15,44 17,50 15,56 13,50" fill="#d40000"/>
+      </g>
+      <rect x="0" y="0" width="160" height="100" fill="none" stroke="#111111" stroke-width="1"/>
+    </g>
+
+    <text x="730" y="500" font-size="24" font-weight="bold">GOVERNMENT OF ZIMBABWE</text>
+    <text x="730" y="528" font-size="24" font-weight="bold">NOT FOR RESALE</text>
+  </g>
+
+  <!-- ===================== SECTION 3: Navy brand panel ===================== -->
+  <g text-anchor="middle" fill="#ffffff">
+    <g transform="translate(1147,95)">
+      <rect x="-45" y="-45" width="90" height="90" fill="#3d7ab5" transform="rotate(45)"/>
+      <text x="0" y="12" font-size="34" font-weight="bold" fill="#ffffff" text-anchor="middle">S</text>
+    </g>
+    <text x="1147" y="205" font-size="34" fill="#7fb3dd">Syvern</text>
+
+    <text x="1147" y="330" font-size="56" font-weight="bold">1<tspan font-size="30">L</tspan></text>
+
+    <g font-size="14">
+      <text x="1147" y="405">Distributed by:</text>
+      <text x="1147" y="425" font-weight="bold">Syvern Investments</text>
+      <text x="1147" y="446" font-size="13">559 Ventersburg, Cleveland, Msasa,</text>
+      <text x="1147" y="463" font-size="13">Harare, Zimbabwe</text>
+      <text x="1147" y="483" font-size="13">Tel: +263 242 747161 | info@syvern.com</text>
+    </g>
+
+    <text x="1147" y="530" font-size="13">Country of Origin: South Africa</text>
+  </g>
+
+  <!-- ===================== SECTION 4: Storage / directions ===================== -->
+  <g fill="#111111" font-size="14">
+    <text x="1295" y="35" font-size="19" font-weight="bold">Storage and handling:</text>
+    <text x="1295" y="58">
+      <tspan x="1295" dy="0">LIQUID LIME is <tspan font-weight="bold">non-hazardous</tspan> and</tspan>
+      <tspan x="1295" dy="18">non-flammable. Avoid direct skin and eye contact.</tspan>
+      <tspan x="1295" dy="18">Store in a well, cool and dry environment away</tspan>
+      <tspan x="1295" dy="18">from direct sunlight.</tspan>
+      <tspan x="1295" dy="18">Keep away from children, uninformed people,</tspan>
+      <tspan x="1295" dy="18">animals and foodstuffs.</tspan>
+    </text>
+
+    <text x="1295" y="182" font-size="17" font-weight="bold">General precautions:</text>
+    <text x="1295" y="204">&#8226; Handle with care</text>
+    <text x="1295" y="224">&#8226; Do not re-use the container for any other purpose</text>
+
+    <text x="1295" y="256" font-size="17" font-weight="bold">Compatibility:</text>
+    <text x="1295" y="278">
+      <tspan x="1295" dy="0">It is advisable to do a compatibility test prior to mixing</tspan>
+      <tspan x="1295" dy="18">LIQUID LIME</tspan>
+      <tspan x="1295" dy="18">with other agricultural products.</tspan>
+    </text>
+
+    <text x="1295" y="352" font-size="17" font-weight="bold">Method of application:</text>
+    <text x="1295" y="374">
+      <tspan x="1295" dy="0">Foliar Application &#8211; Spray direct onto plants during</tspan>
+      <tspan x="1295" dy="18">actively growing period.</tspan>
+      <tspan x="1295" dy="18">Soil Application &#8211; Inject through the irrigation system</tspan>
+      <tspan x="1295" dy="18">or sprey direct to the soil.</tspan>
+    </text>
+
+    <text x="1295" y="472" font-size="17" font-weight="bold">Directions for use:</text>
+    <text x="1295" y="494">&#8226; Shake container well before use</text>
+    <text x="1295" y="514">&#8226; Half fill knapsack sprayer with water</text>
+    <text x="1295" y="534">&#8226; Mix recommended ratio of LIQUID LIME in</text>
+    <text x="1313" y="552">sprayer water</text>
+    <text x="1295" y="572">&#8226; Fill knapsack with water</text>
+  </g>
+
+  <!-- ===================== Bottom black banner ===================== -->
+  <rect x="0" y="600" width="1700" height="40" fill="#000000"/>
+  <text x="850" y="626" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold" letter-spacing="0.5">SEE CONTAINER SIDE FOR BATCH NO, MANUFACTURING AND EXPIRY DATE</text>
+</svg>
